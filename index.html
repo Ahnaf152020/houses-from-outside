@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Houses from Outside - CSE4204 Final Project</title>
+		<style>
+			body { margin: 0; overflow: hidden; font-family: sans-serif; }
+			#info {
+				position: absolute; top: 10px; left: 10px; color: white;
+				background: rgba(0,0,0,0.55); padding: 8px 12px; border-radius: 6px;
+				font-size: 13px; line-height: 1.6;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="info">
+			Mouse drag: rotate camera manually | Scroll: zoom<br>
+			Click cottage: change its texture<br>
+			Click elsewhere / N key: Morning &rarr; Day &rarr; Evening &rarr; Night<br>
+			Space: pause/resume auto camera orbit<br>
+			L: toggle light rotation | Arrow Up/Down: light speed<br>
+			P: pause/resume camera orbit and light rotation together<br>
+			S: cycle season (Summer &rarr; Autumn &rarr; Winter &rarr; Spring)
+		</div>
+		<script type="importmap">
+			{ "imports": { "three": "./vendor/three.module.min.js" } }
+		</script>
+		<script type="module" src="./houses-scene.js"></script>
+	</body>
+</html>
